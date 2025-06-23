@@ -9,7 +9,7 @@ Cada sistema tiene su propia lógica y conjunto de reglas, pero todos están dis
 ## 🏰 Mazmorras
 Las mazmorras son espacios hostiles llenos de monstruos, trampas y recompensas. Constituyen uno de los pilares centrales del juego.
 
-![Mazmorra](Imágenes/Mazmorra.jpg)
+![Mazmorra](https://github.com/RedDnD/RolFantasy/blob/main/Imágenes/Mazmorra.jpg)
 
 ➡️ [Ver página de Mazmorras](./Mazmorras)
 
