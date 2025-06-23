@@ -6,9 +6,11 @@ Cada sistema tiene su propia lógica y conjunto de reglas, pero todos están dis
 
 ---
 
-## 🏰 [Mazmorras]
+## 🏰 Mazmorras
 Las mazmorras son espacios hostiles llenos de monstruos, trampas y recompensas. Constituyen uno de los pilares centrales del juego.
-![](Imágenes/Mazmorra.jpg)
+
+!(Imágenes/Mazmorra.jpg)
+
 ➡️ [Ver página de Mazmorras](./Mazmorras)
 
 ---
